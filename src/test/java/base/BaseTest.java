@@ -19,6 +19,11 @@ public class BaseTest
         driver.get("https://www.saucedemo.com/");
     }
 
+    public WebDriver getDriver()
+    {
+        return driver;
+    }
+
     @AfterMethod
     public void tearDown()
     {
