@@ -9,9 +9,9 @@ import utilities.ScreenshotListener;
 @Listeners(ScreenshotListener.class)
 public class FailureScreenshotCaptureTest extends BaseTest
 {
-    /*@Test
-    public void VerifyFailureScreenshotCapture()
+    @Test
+    public void verifyScreenshotCapture()
     {
-        Assert.fail("Intentional Failure to Check Screenshot Capturing!!");
-    }*/
+        Assert.fail("Intentional Failure to check screenshot Capture!!!");
+    }
 }
